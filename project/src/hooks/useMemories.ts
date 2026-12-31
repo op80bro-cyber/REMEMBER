@@ -9,6 +9,7 @@ export function useMemories() {
   const mounted = useRef(true);
 
   useEffect(() => {
+    mounted.current = true;
     return () => {
       mounted.current = false;
     };

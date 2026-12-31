@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Brain, LogOut, Moon, Plus, Sun, Search, X, LayoutGrid, CalendarDays, Home, Sparkles } from 'lucide-react';
-import { AuthProvider, useAuth } from '@/hooks/useAuth';
+import { AuthProvider } from '@/hooks/useAuthProvider';
+import { useAuth } from '@/hooks/useAuth';
 import { useTheme } from '@/hooks/useTheme';
 import { useMemories } from '@/hooks/useMemories';
 import { useToasts } from '@/hooks/useToasts';
